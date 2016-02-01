@@ -1,0 +1,37 @@
+*DISPLAY*
+  tempo corrido (do dia)
+  tempo aproveitado (em que esta trabalhando)
+  tempo restante (do dia)
+  tempo restante (da tarefa se atual)
+  tempo corrido da tarefa (se corrente)
+
+*FUNCTIONALITIES*
+  SEARCH
+    * by task number
+    * by date range
+
+*DATA MODEL*
+(we'll save just task numbers, no name for while)
+
+work_day (
+  * initial_hour
+  * final_hour
+  * week_days
+)
+
+task (
+  * task_number       (unique, pk, not auto_increment, will be defined by user)
+  * date_time_creation
+  * estimated_hours
+  * work_hours_total
+  * data finalizacao
+  * foi trabalhado após finalização? S/N
+)
+
+time_worked (
+  * id_time_work
+  * task_number
+  * ini_time
+  * end_time
+  * date
+)
