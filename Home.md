@@ -1,16 +1,16 @@
-*DISPLAY*
+**DISPLAY**
   tempo corrido (do dia)
   tempo aproveitado (em que esta trabalhando)
   tempo restante (do dia)
   tempo restante (da tarefa se atual)
   tempo corrido da tarefa (se corrente)
 
-*FUNCTIONALITIES*
+**FUNCTIONALITIES**
   SEARCH
     * by task number
     * by date range
 
-*DATA MODEL*
+**DATA MODEL**
 (we'll save just task numbers, no name for while)
 
 work_day (
