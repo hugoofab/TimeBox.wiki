@@ -1,9 +1,10 @@
-- ARDUINO
-- DISPLAY 20X2
-- 
+- Arduino
+- Display 20X2
+- SDCard reader
+- Ultrasom
 
 ETHERNET SHIELD (18,00)
-for future web service comunication 
+for future web service comunication
 http://produto.mercadolivre.com.br/MLB-680771942-modulo-ethernet-shield-enc28j60-arduino-pic-atmel-avr-_JM#D[S:ADV,L:VQCATCORE_LST,V:2]
 
 KEYBOARD (16,00)
