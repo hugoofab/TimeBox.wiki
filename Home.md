@@ -35,3 +35,18 @@ time_worked (
   * end_time
   * date
 )
+
+task_status(
+  * id_status
+  * ds_status
+)
+
+insert into task_status ( ds_status ) values 
+( "Created" ),
+( "Delivered" ),
+
+task_status_history (
+  * id_task
+  * datetime
+  * id_status
+)
