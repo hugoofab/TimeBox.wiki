@@ -6,9 +6,14 @@
   tempo corrido da tarefa (se corrente)
 
 **FUNCTIONALITIES**
+  TIME COUNTER
+    * Time Counter
+      elapsed and regressive task time counter
+    * SubCounter define sub counter for a small sub-task to limit time you work on then
   SEARCH
     * by task number
     * by date range
+  REPORT
 
 **DATA MODEL**
 (we'll save just task numbers, no name for while)
