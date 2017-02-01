@@ -19,6 +19,11 @@
   
   **REPORT**
 
+**BUSINESS RULES**
+  * When you finish a long task you should stop for minutes
+  * When you are focused in a late task without stop last x minutes you should stop for a while to refresh mind and maybe re think things
+  * Device can (if it was set to) eventually notice user to make sure He's focused in his work
+
 **HUMAN MAN INTERFACE**
 
   **BUTTONS**
@@ -43,9 +48,9 @@
   * in settings screen: enter
 
   **increase time**
-    * in active timer: increase by +5
-    * in settings screen: go to next option
-    * in option setting: change setting by +1 if number, increase letter if string
+  * in active timer: increase by +5
+  * in settings screen: go to next option
+  * in option setting: change setting by +1 if number, increase letter if string
 
   **decrease time**
   * in active timer: decrease by -5
