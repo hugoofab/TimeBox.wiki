@@ -7,13 +7,13 @@
 
 **FUNCTIONALITIES**
   TIME COUNTER
-    * Time Counter
-      elapsed and regressive task time counter
-    * SubCounter define sub counter for a small sub-task to limit time you work on then
-    * é possível identificar o tempo em que você perde com uma funcionalidade porque precisa de treinamento?
+  * Time Counter
+    elapsed and regressive task time counter
+  * SubCounter define sub counter for a small sub-task to limit time you work on then
+  * é possível identificar o tempo em que você perde com uma funcionalidade porque precisa de treinamento?
   SEARCH
-    * by task number
-    * by date range
+  * by task number
+  * by date range
   REPORT
 
 **HUMAN MAN INTERFACE**
