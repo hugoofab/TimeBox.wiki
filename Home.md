@@ -23,6 +23,7 @@
   * When you finish a long task you should stop for minutes
   * When you are focused in a late task without stop last x minutes you should stop for a while to refresh mind and maybe re think things
   * Device can (if it was set to) eventually notice user to make sure He's focused in his work
+  * no inicio do dia, o usuário poderá opcionalmente dizer que horas foi dormir ontem e que horas acordou hoje, apenas para fins de estatísticas.
 
 **HUMAN MAN INTERFACE**
 
