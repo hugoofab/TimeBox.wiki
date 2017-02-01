@@ -6,6 +6,7 @@
   tempo corrido da tarefa (se corrente)
 
 **FUNCTIONALITIES**
+
   **TIME COUNTER**
   * Time Counter
     elapsed and regressive task time counter
