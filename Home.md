@@ -12,37 +12,41 @@
     elapsed and regressive task time counter
   * SubCounter define sub counter for a small sub-task to limit time you work on then
   * é possível identificar o tempo em que você perde com uma funcionalidade porque precisa de treinamento?
+  
   **SEARCH**
   * by task number
   * by date range
+  
   **REPORT**
 
 **HUMAN MAN INTERFACE**
   BUTTONS
-    * Reset
-      * in active timer: cancel active timer
-      * in active task: cancel active task and go to a new task
-      * other: go to home screen
-      * in option setting: go to home screen without save
-    * Back
-      * in active timer: back to active task
-      * in active task: back to home screen
-      * in settings screen: back to prior screen up to reach home screen
-      * in option setting: step left erasing data
-    * Start
-      * home screen: new task?
-      * pause task: continue task
-      * active task but no active timer: start default timer
-      * out of active timer screen but with active timer running: go to active timer screen
-      * in settings screen: enter
+  **Reset**
+    * in active timer: cancel active timer
+    * in active task: cancel active task and go to a new task
+    * other: go to home screen
+    * in option setting: go to home screen without save
+  
+  **Back**
+    * in active timer: back to active task
+    * in active task: back to home screen
+    * in settings screen: back to prior screen up to reach home screen
+    * in option setting: step left erasing data
+
+  **Start**
+    * home screen: new task?
+    * pause task: continue task
+    * active task but no active timer: start default timer
+    * out of active timer screen but with active timer running: go to active timer screen
+    * in settings screen: enter
     * increase time
       * in active timer: increase by +5
       * in settings screen: go to next option
       * in option setting: change setting by +1 if number, increase letter if string
-    * decrease time
-      * in active timer: decrease by -5
-      * in settings screen: back to prior option
-      * in option setting: change setting by -1 if number, decrease letter if string
+  **decrease time**
+    * in active timer: decrease by -5
+    * in settings screen: back to prior option
+    * in option setting: change setting by -1 if number, decrease letter if string
         
 
 
