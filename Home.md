@@ -22,8 +22,12 @@
 **BUSINESS RULES**
   * When you finish a long task you should stop for minutes
   * When you are focused in a late task without stop last x minutes you should stop for a while to refresh mind and maybe re think things
-  * Device can (if it was set to) eventually notice user to make sure He's focused in his work
+  * Device can (if it was set to) eventually notice user to make sure He's focused in his work, se o usuário demorar 30s pra responder, o tempo da tarefa é pausado
   * no inicio do dia, o usuário poderá opcionalmente dizer que horas foi dormir ontem e que horas acordou hoje, apenas para fins de estatísticas.
+  * você pode agendar várias tarefas onde você irá estimar o tempo de cada e o sistema será flexível caso você precise de mais tempo
+  * uma tarefa não irá iniciar automáticamente após a outra sem a intervenção do usuário (o tempo estimado inicialmente e o tempo total será registrado para relatório estatístico e ajudar nas próximas estimativas)
+  * o registro de várias tarefas deve ser muito prático, e pode ser feito através de interface web para poder digitar de uma forma simples
+  * deve ser possível conectar pelo celular via wifi ao sistema para entrar os dados das tarefas, caso não possa conectar o TimeBox na rede corporativa
 
 **HUMAN MAN INTERFACE**
 
