@@ -12,6 +12,7 @@
     elapsed and regressive task time counter
   * SubCounter define sub counter for a small sub-task to limit time you work on then
   * é possível identificar o tempo em que você perde com uma funcionalidade porque precisa de treinamento?
+  * pedir pausa - voltar à tarefa. isso vai definir uma pausa extraordinária e será contabilizado no relatório (deve iniciar um cronometro que irá exibir tempo incremental até que seja solicitado o retorno
   
   **SEARCH**
   * by task number
